@@ -47,12 +47,26 @@
         <ul class="nav-list">
           <li><a href="index.html" class="nav-link">Início</a></li>
           <li><a href="quem-somos.html" class="nav-link">Quem somos</a></li>
-          <li><a href="vitorino-odontologia.html" class="nav-link nav-link--odonto">Vitorino Odontologia</a></li>
-          <li><a href="parceiros.html" class="nav-link">Parceiros</a></li>
+          <li class="nav-item--dropdown">
+            <button type="button" class="nav-link nav-link--odonto nav-dropdown-trigger" aria-expanded="false" aria-haspopup="true">
+              Atendimento odontológico <span class="nav-dropdown-caret" aria-hidden="true">▾</span>
+            </button>
+            <ul class="nav-dropdown" aria-label="Modalidades e áreas de atendimento odontológico">
+              <li><a href="vitorino-odontologia.html" class="nav-dropdown__link nav-dropdown__link--overview">Visão geral · Vitorino Odontologia</a></li>
+              <li><a href="odontologia-domiciliar.html" class="nav-dropdown__link">Dentista em casa (Domiciliar)</a></li>
+              <li><a href="odontologia-hospitalar.html" class="nav-dropdown__link">Hospitalar e beira-leito</a></li>
+              <li><a href="odontologia-para-home-care.html" class="nav-dropdown__link">Home Care</a></li>
+              <li><a href="odontologia-para-ilpis.html" class="nav-dropdown__link">ILPI (Instituições para Idosos)</a></li>
+              <li><a href="odontologia-para-pacientes-oncologicos.html" class="nav-dropdown__link">Oncologia</a></li>
+              <li><a href="vitorino-odontologia.html#periodontia" class="nav-dropdown__link">Periodontia e Periodontia Médica</a></li>
+              <li><a href="odontologia-necessidades-especiais.html" class="nav-dropdown__link">Necessidades especiais e neurodivergências</a></li>
+            </ul>
+          </li>
+          <li><a href="para-profissionais.html" class="nav-link">Para profissionais</a></li>
+          <li><a href="para-instituicoes.html" class="nav-link">Para instituições</a></li>
           <li><a href="https://vitorino-odontologia.blogspot.com/" class="nav-link" target="_blank" rel="noopener noreferrer">Blog</a></li>
           <li><a href="contato.html" class="nav-link">Contato</a></li>
         </ul>
-        <a href="contato.html" class="btn btn--odonto btn--sm nav-cta">Sou novo paciente</a>
       </nav>
     </div>
   </header>
@@ -69,8 +83,9 @@
         <div class="btn-group" style="justify-content: center;">
           <a href="index.html" class="btn btn--primary">Ir para a Página Inicial</a>
           <a href="vitorino-odontologia.html" class="btn btn--odonto">Vitorino Odontologia</a>
-          <a href="quem-somos.html" class="btn btn--outline">Quem somos e Trajetória</a>
-          <a href="contato.html" class="btn btn--saude">Sou novo paciente / Contato</a>
+          <a href="para-profissionais.html" class="btn btn--saude">Para Profissionais</a>
+          <a href="para-instituicoes.html" class="btn btn--outline">Para Instituições</a>
+          <a href="contato.html" class="btn btn--outline">Contato</a>
         </div>
       </div>
     </section>
@@ -79,7 +94,7 @@
   <footer class="site-footer" role="contentinfo">
     <div class="container">
       <div class="footer-bottom" style="border-top: none; padding-top: 0;">
-        <p>© 2026 Vitorino Saúde &amp; Vitorino Odontologia · Dra. Danielly Vitorino — Dra HospitalLAR (CRO-DF 14.465)</p>
+        <p>© 2026 Vitorino Saúde &amp; Vitorino Odontologia · Dra. Danielly Vitorino — Dra. HospitalLAR (CRO-DF 14.465)</p>
         <div style="display: flex; gap: 20px; flex-wrap: wrap;">
           <a href="index.html" style="color: var(--blue-saude);">Início</a>
           <a href="contato.html" style="color: var(--blue-saude);">Contato</a>

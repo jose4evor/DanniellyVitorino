@@ -12,8 +12,10 @@
   </script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contato e Entrada do Novo Paciente | Vitorino Saúde &amp; Vitorino Odontologia</title>
-  <meta name="description" content="Inicie seu atendimento odontológico domiciliar, hospitalar, em Home Care ou ILPI, ou converse sobre encaminhamentos e parcerias em Brasília, DF e entorno.">
+  <title>Contato e Primeiro Atendimento | Vitorino Odontologia &amp; Vitorino Saúde — Brasília, DF</title>
+  <meta name="description" content="Inicie sua conversa com a Vitorino Odontologia em Brasília, DF e entorno: atendimento domiciliar (dentista em casa), hospitalar, Home Care, ILPIs, encaminhamentos profissionais e parcerias institucionais.">
+  <meta name="keywords" content="contato Vitorino Odontologia, dentista em casa Brasília, odontologia domiciliar, odontologia hospitalar, Home Care, ILPI, Dra. Danielly Vitorino, Dra. HospitalLAR">
+  <link rel="canonical" href="https://vitorinosaude.com.br/contato.html">
   <link rel="icon" type="image/png" href="assets/logo-vitorino.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -26,8 +28,8 @@
   <div class="header-topbar">
     <div class="container header-topbar__inner">
       <div class="header-topbar__info">
-        <span><strong>Vitorino Saúde</strong> · Cuidado integral centrado no paciente</span>
-        <span>Atuação clínica atual: <strong>Vitorino Odontologia</strong> (Brasília, DF e entorno)</span>
+        <span><strong>Vitorino Odontologia</strong> · Cuidado odontológico em casa, hospital, Home Care e ILPIs</span>
+        <span>Brasília, DF e entorno · <strong>Dra. Danielly Vitorino — Dra. HospitalLAR</strong> (CRO-DF 14.465)</span>
       </div>
       <div class="header-topbar__links">
         <a href="educacao-continuada.html">Educação e Capacitação</a>
@@ -52,12 +54,26 @@
         <ul class="nav-list">
           <li><a href="index.html" class="nav-link">Início</a></li>
           <li><a href="quem-somos.html" class="nav-link">Quem somos</a></li>
-          <li><a href="vitorino-odontologia.html" class="nav-link nav-link--odonto">Vitorino Odontologia</a></li>
-          <li><a href="parceiros.html" class="nav-link">Parceiros</a></li>
+          <li class="nav-item--dropdown">
+            <button type="button" class="nav-link nav-link--odonto nav-dropdown-trigger" aria-expanded="false" aria-haspopup="true">
+              Atendimento odontológico <span class="nav-dropdown-caret" aria-hidden="true">▾</span>
+            </button>
+            <ul class="nav-dropdown" aria-label="Modalidades e áreas de atendimento odontológico">
+              <li><a href="vitorino-odontologia.html" class="nav-dropdown__link nav-dropdown__link--overview">Visão geral · Vitorino Odontologia</a></li>
+              <li><a href="odontologia-domiciliar.html" class="nav-dropdown__link">Dentista em casa (Domiciliar)</a></li>
+              <li><a href="odontologia-hospitalar.html" class="nav-dropdown__link">Hospitalar e beira-leito</a></li>
+              <li><a href="odontologia-para-home-care.html" class="nav-dropdown__link">Home Care</a></li>
+              <li><a href="odontologia-para-ilpis.html" class="nav-dropdown__link">ILPI (Instituições para Idosos)</a></li>
+              <li><a href="odontologia-para-pacientes-oncologicos.html" class="nav-dropdown__link">Oncologia</a></li>
+              <li><a href="vitorino-odontologia.html#periodontia" class="nav-dropdown__link">Periodontia e Periodontia Médica</a></li>
+              <li><a href="odontologia-necessidades-especiais.html" class="nav-dropdown__link">Necessidades especiais e neurodivergências</a></li>
+            </ul>
+          </li>
+          <li><a href="para-profissionais.html" class="nav-link">Para profissionais</a></li>
+          <li><a href="para-instituicoes.html" class="nav-link">Para instituições</a></li>
           <li><a href="https://vitorino-odontologia.blogspot.com/" class="nav-link" target="_blank" rel="noopener noreferrer">Blog</a></li>
           <li><a href="contato.html" class="nav-link" aria-current="page">Contato</a></li>
         </ul>
-        <a href="#form-novo-paciente" class="btn btn--odonto btn--sm nav-cta">Sou novo paciente</a>
       </nav>
     </div>
   </header>
@@ -181,33 +197,51 @@
                   <input type="text" id="contato-regiao" name="regiao" class="form-control" placeholder="Ex.: Brasília, Águas Claras, Taguatinga">
                 </div>
 
-                <div class="form-group form-group--full">
+                <div class="form-group">
                   <label for="contato-interesse" class="form-label">
-                    Interesse <span class="form-label__optional">(opcional)</span>
+                    Interesse principal <span class="form-label__optional">(opcional)</span>
                   </label>
                   <select id="contato-interesse" name="interesse" class="form-control">
                     <option value="">Selecione uma opção</option>
-                    <option value="Atendimento odontológico">Atendimento odontológico</option>
-                    <option value="Orientação inicial">Orientação inicial</option>
+                    <option value="Atendimento odontológico domiciliar (dentista em casa)">Atendimento domiciliar (dentista em casa)</option>
+                    <option value="Atendimento odontológico hospitalar ou à beira-leito">Atendimento hospitalar / à beira-leito</option>
+                    <option value="Atendimento em Home Care ou ILPI">Atendimento em Home Care ou ILPI</option>
+                    <option value="Atendimento odontológico">Outro atendimento odontológico / orientação inicial</option>
                     <option value="Encaminhamento profissional">Encaminhamento profissional</option>
                     <option value="Parceria institucional ou empresarial">Parceria institucional ou empresarial</option>
-                    <option value="Educação ou capacitação">Educação / capacitação</option>
+                    <option value="Educação ou capacitação">Educação / capacitação de equipes e cuidadores</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label for="contato-origem" class="form-label">
+                    Como conheceu a Vitorino? <span class="form-label__optional">(opcional)</span>
+                  </label>
+                  <select id="contato-origem" name="origem" class="form-control">
+                    <option value="">Selecione uma opção</option>
+                    <option value="Instagram @dra.hospitallar">Instagram @dra.hospitallar</option>
+                    <option value="Instagram @vitorinosaude">Instagram @vitorinosaude</option>
+                    <option value="Busca no Google">Busca no Google</option>
+                    <option value="Indicação de familiar ou conhecido">Indicação de familiar ou conhecido</option>
+                    <option value="Indicação de profissional de saúde">Indicação de profissional de saúde</option>
+                    <option value="Livro, palestra ou evento">Livro, palestra ou evento</option>
+                    <option value="Outro">Outro</option>
                   </select>
                 </div>
 
                 <div class="form-group form-group--full">
                   <label for="contato-mensagem" class="form-label">
-                    Mensagem opcional <span class="form-label__optional">(opcional)</span>
+                    Mensagem breve <span class="form-label__optional">(opcional)</span>
                   </label>
-                  <textarea id="contato-mensagem" name="mensagem" rows="3" class="form-control" placeholder="Descreva brevemente sua necessidade..."></textarea>
+                  <textarea id="contato-mensagem" name="mensagem" rows="3" class="form-control" placeholder="Informe brevemente o contexto (ex.: casa, hospital, Home Care ou ILPI)..."></textarea>
                   <span class="form-help">
-                    <strong>Orientação importante:</strong> evite o envio de exames ou informações clínicas detalhadas nesta etapa inicial.
+                    <strong>Proteção de dados de saúde (LGPD):</strong> nesta etapa inicial, <strong>não envie exames, diagnósticos, fotos clínicas ou número de prontuário</strong>. Caso sejam necessários, serão solicitados posteriormente por canal e finalidade adequados.
                   </span>
                 </div>
               </div>
 
               <div class="form-disclaimer" role="note">
-                <strong>Aviso:</strong> os dados preenchidos serão encaminhados pelo WhatsApp. <strong>A solicitação de contato não confirma o agendamento.</strong> A equipe orientará os próximos passos. Consulte nossa <a href="politica-privacidade.html">Política de Privacidade</a>.
+                <strong>Aviso importante:</strong> os dados preenchidos organizam a triagem inicial e são encaminhados voluntariamente ao WhatsApp oficial da Vitorino Odontologia. <strong>A solicitação de contato não confirma agendamento nem substitui avaliação clínica.</strong> A equipe responderá conforme disponibilidade para orientar os próximos passos. Consulte nossa <a href="politica-privacidade.html">Política de Privacidade</a>.
               </div>
 
               <div style="margin-top: 22px;">
@@ -219,7 +253,7 @@
               <div id="form-feedback" class="form-feedback" role="status" aria-live="polite">
                 <span aria-hidden="true">✔</span>
                 <div>
-                  <strong>Dados prontos para envio no WhatsApp.</strong> Se a nova aba não abrir automaticamente, clique diretamente em <a href="https://wa.me/556182559552" target="_blank" rel="noopener noreferrer">(61) 8255-9552</a>.
+                  <strong>Mensagem preparada para o WhatsApp da Vitorino Odontologia.</strong> Nossa equipe receberá suas informações iniciais para triagem — lembrando que este contato ainda não confirma agendamento. Se a nova aba não abrir automaticamente, clique em <a href="https://wa.me/556182559552" target="_blank" rel="noopener noreferrer">(61) 8255-9552</a>.
                 </div>
               </div>
             </form>
@@ -233,31 +267,34 @@
               </p>
               <div style="display: grid; gap: 10px; margin-top: 8px;">
                 <a
-                  href="https://wa.me/556182559552?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20atendimento%20odontol%C3%B3gico."
+                  href="https://wa.me/556182559552?text=%5BSite%20%C2%B7%20Paciente%2FFamiliar%5D%20Ol%C3%A1!%20Gostaria%20de%20iniciar%20uma%20conversa%20sobre%20atendimento%20odontol%C3%B3gico%20pela%20Vitorino%20Odontologia."
                   target="_blank"
                   rel="noopener noreferrer"
                   class="btn btn--odonto btn--sm"
                   data-track-intent="atendimento"
+                  data-track-location="contato_sidebar"
                 >
-                  WhatsApp: Atendimento Odontológico
+                  WhatsApp: Sou paciente ou familiar
                 </a>
                 <a
-                  href="https://wa.me/556182559552?text=Ol%C3%A1!%20Sou%20profissional%20de%20sa%C3%BAde%20e%20gostaria%20de%20conversar%20sobre%20um%20encaminhamento."
+                  href="https://wa.me/556182559552?text=%5BSite%20%C2%B7%20Profissional%5D%20Ol%C3%A1!%20Sou%20profissional%20de%20sa%C3%BAde%20e%20gostaria%20de%20conversar%20sobre%20um%20encaminhamento%20para%20a%20Vitorino%20Odontologia."
                   target="_blank"
                   rel="noopener noreferrer"
                   class="btn btn--saude btn--sm"
                   data-track-intent="encaminhamento"
+                  data-track-location="contato_sidebar"
                 >
-                  WhatsApp: Encaminhamento Profissional
+                  WhatsApp: Sou profissional de saúde
                 </a>
                 <a
-                  href="https://wa.me/556182559552?text=Ol%C3%A1!%20Represento%20uma%20institui%C3%A7%C3%A3o%20ou%20empresa%20e%20gostaria%20de%20conversar%20sobre%20parceria."
+                  href="https://wa.me/556182559552?text=%5BSite%20%C2%B7%20Institui%C3%A7%C3%A3o%2FEmpresa%5D%20Ol%C3%A1!%20Represento%20uma%20institui%C3%A7%C3%A3o%20ou%20empresa%20e%20gostaria%20de%20conversar%20sobre%20possibilidades%20de%20parceria."
                   target="_blank"
                   rel="noopener noreferrer"
                   class="btn btn--primary btn--sm"
                   data-track-intent="parceria"
+                  data-track-location="contato_sidebar"
                 >
-                  WhatsApp: Parceria Institucional
+                  WhatsApp: Represento uma instituição
                 </a>
               </div>
               <hr style="border: 0; border-top: 1px solid rgba(48, 53, 143, 0.12); margin: 14px 0;">
@@ -288,22 +325,28 @@
           <a href="index.html" class="brand-logo" style="margin-bottom: 16px;">
             <img src="assets/logo-vitorino-saude-light.svg" alt="Vitorino Saúde" width="220" height="46">
           </a>
-          <p style="color: var(--text-on-dark-muted); font-size: 0.95rem; margin-bottom: 14px;">
-            Um propósito de cuidado integral, centrado em cada paciente. Atuação assistencial atual pela <strong>Vitorino Odontologia</strong>.
+          <p style="color: var(--bg-beige); font-size: 0.95rem; font-weight: 700; margin-bottom: 4px;">
+            Vitorino Odontologia
           </p>
-          <p style="color: var(--bg-beige); font-size: 0.92rem; font-weight: 600;">
-            Responsável Técnica e Fundadora:<br>
-            Dra. Danielly Vitorino — Dra Hospital<span class="lar-highlight">LAR</span><br>
-            CRO-DF 14.465
+          <p style="color: var(--text-on-dark-muted); font-size: 0.92rem; margin-bottom: 12px;">
+            Cuidado odontológico em casa, no hospital, em Home Care e em ILPIs · Brasília, DF e entorno.
           </p>
+          <div class="brand-signature-box">
+            <p style="color: var(--bg-beige); font-size: 0.9rem; font-weight: 700; line-height: 1.5;">
+              Dra. Danielly Vitorino — Dra. Hospital<span class="lar-highlight">LAR</span><br>
+              <span style="font-weight: 400; color: var(--text-on-dark-muted);">Cirurgiã-dentista · CRO-DF 14.465<br>Fundadora da Vitorino Odontologia e da Vitorino Saúde</span>
+            </p>
+          </div>
         </div>
 
         <div>
-          <h3 class="footer-title">Institucional</h3>
+          <h3 class="footer-title">Institucional e Públicos</h3>
           <ul class="footer-links">
-            <li><a href="index.html">Início (Vitorino Saúde)</a></li>
+            <li><a href="index.html">Início</a></li>
             <li><a href="quem-somos.html">Quem somos e Trajetória</a></li>
-            <li><a href="parceiros.html">Parceiros e Encaminhamentos</a></li>
+            <li><a href="para-profissionais.html">Para Profissionais de Saúde</a></li>
+            <li><a href="para-instituicoes.html">Para Instituições e Empresas</a></li>
+            <li><a href="parceiros.html">Parceiros e Coworking Saturno</a></li>
             <li><a href="educacao-continuada.html">Educação e Capacitação</a></li>
             <li><a href="https://vitorino-odontologia.blogspot.com/" target="_blank" rel="noopener noreferrer">Blog Vitorino ↗</a></li>
             <li><a href="https://daniellyvitorino.wperfil.com.br/" target="_blank" rel="noopener noreferrer">Livro: As Coras (Capítulo) ↗</a></li>
@@ -311,15 +354,16 @@
         </div>
 
         <div>
-          <h3 class="footer-title">Vitorino Odontologia</h3>
+          <h3 class="footer-title">Atendimento Odontológico</h3>
           <ul class="footer-links">
-            <li><a href="vitorino-odontologia.html">Visão geral dos atendimentos</a></li>
-            <li><a href="odontologia-domiciliar.html">Odontologia Domiciliar</a></li>
+            <li><a href="vitorino-odontologia.html">Visão geral · Vitorino Odontologia</a></li>
+            <li><a href="odontologia-domiciliar.html">Dentista em Casa (Domiciliar)</a></li>
             <li><a href="odontologia-hospitalar.html">Odontologia Hospitalar</a></li>
             <li><a href="atendimento-a-beira-leito.html">Atendimento à Beira-Leito</a></li>
             <li><a href="odontologia-para-home-care.html">Odontologia para Home Care</a></li>
             <li><a href="odontologia-para-ilpis.html">Odontologia para ILPIs</a></li>
             <li><a href="odontologia-para-pacientes-oncologicos.html">Pacientes Oncológicos</a></li>
+            <li><a href="odontologia-necessidades-especiais.html">Necessidades Especiais</a></li>
             <li><a href="servicos-empresas.html">Serviços para Empresas</a></li>
           </ul>
         </div>
